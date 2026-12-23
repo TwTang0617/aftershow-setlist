@@ -1,0 +1,4 @@
+work/ocr_runtime/
+__pycache__/
+*.log
+.env
